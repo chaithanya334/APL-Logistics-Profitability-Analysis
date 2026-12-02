@@ -12,7 +12,7 @@ An end-to-end data analytics project that analyzes customer performance, product
 6. [KPI and Measure Definitions](#6-kpi-and-measure-definitions)
 7. [Key Business Insights](#7-key-business-insights)
 8. [Project Structure](#8-project-structure)
-9. [Screenshots and Dashboard Access](#9-screenshots-and-dashboard-access)
+9. [ Dashboard Access](#9-dashboard-access)
 10. [How to Run the Project](#10-how-to-run-the-project)
 11. [Troubleshooting](#11-troubleshooting)
 12. [Assumptions and Limitations](#12-assumptions-and-limitations)
@@ -185,6 +185,12 @@ APL_Logistics_Profitability_Analysis/
 - Customer Value Dashboard
 - Product and Category Performance
 - Discount Impact Analysis
+
+## 9.Dashboard Access
+
+### Live Links
+- **GitHub Repository:** [APL-Logistics-Profitability-Analysis](https://github.com/chaithanya334/APL-Logistics-Profitability-Analysis/tree/main)
+- **Live App:** [Open the Streamlit dashboard](https://apl-logistics-profitability-analysis-chpmunrthzuznjyrlpqtmf.streamlit.app/)
 
 
 ## 10. How to Run the Project
