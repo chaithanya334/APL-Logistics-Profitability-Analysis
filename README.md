@@ -189,7 +189,7 @@ APL_Logistics_Profitability_Analysis/
 ## 9.Dashboard Access
 
 ### Live Links
-- **GitHub Repository:** [APL-Logistics-Profitability-Analysis](https://github.com/chaithanya334/APL-Logistics-Profitability-Analysis)
+- **GitHub Repository:** [APL-Logistics-Profitability-Analysis](https://github.com/chaithanya334/APL-Logistics-Profitability-Analysis/tree/main)
 - **Live App:** [Open the Streamlit dashboard](https://apl-logistics-profitability-analysis-chpmunrthzuznjyrlpqtmf.streamlit.app/)
 
 
