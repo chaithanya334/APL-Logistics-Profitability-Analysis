@@ -1,0 +1,942 @@
+
+/* =====================================================
+   APL LOGISTICS - BLUE & PURPLE GLASSMORPHISM
+   Compatible with the current app.py
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --purple: #a66bff;
+    --violet: #c18aff;
+    --blue: #438fff;
+    --cyan: #72e5ff;
+    --white: #ffffff;
+    --muted: #e3dcff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    color: var(--white);
+    background:
+        radial-gradient(ellipse at 15% 10%, #5523a9 0%, transparent 42%),
+        radial-gradient(ellipse at 85% 20%, #174fba 0%, transparent 42%),
+        radial-gradient(ellipse at 50% 90%, #53209b 0%, transparent 45%),
+        linear-gradient(125deg, #24105b 0%, #172b80 48%, #35106c 100%);
+}
+
+/* =====================================================
+   TOP NAVIGATION
+===================================================== */
+
+.top-nav {
+    height: 66px;
+    width: 98%;
+    margin: 4px auto 15px;
+    padding: 0 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border: 1px solid rgba(255,255,255,.28);
+    border-radius: 40px;
+
+    background: linear-gradient(
+        110deg,
+        rgba(117,75,207,.42),
+        rgba(37,106,205,.34),
+        rgba(146,76,217,.35)
+    );
+
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    box-shadow:
+        0 8px 35px rgba(10,5,55,.22),
+        inset 0 1px 1px rgba(255,255,255,.22);
+}
+
+.brand-section {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+/* Matches app.py: brand-symbol */
+
+.brand-symbol {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,.2),
+        rgba(129,104,255,.25)
+    );
+
+    border: 1px solid rgba(255,255,255,.3);
+    box-shadow: 0 0 18px rgba(181,138,255,.35);
+}
+
+.brand-symbol svg {
+    width: 31px;
+    height: 31px;
+    color: white;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.brand-sub {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    color: #e1d5ff;
+    margin-top: 3px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-link {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    color: #f0eaff;
+    padding: 12px 17px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+.nav-link.active {
+    background: linear-gradient(110deg, #b65dff, #547aff);
+    box-shadow: 0 0 20px rgba(163,95,255,.55);
+}
+
+.portal-status {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .7px;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.status-dot {
+    height: 9px;
+    width: 9px;
+    border-radius: 50%;
+    background: #5affbc;
+    box-shadow: 0 0 12px #5affbc;
+}
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
+.hero-section {
+    position: relative;
+    min-height: 335px;
+    width: 98%;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 22px;
+
+    background:
+        radial-gradient(
+            ellipse at 75% 45%,
+            rgba(91,100,255,.35),
+            transparent 48%
+        ),
+        linear-gradient(
+            105deg,
+            rgba(57,22,131,.85),
+            rgba(22,76,172,.7),
+            rgba(108,42,175,.75)
+        );
+
+    border: 1px solid rgba(255,255,255,.18);
+
+    box-shadow:
+        0 18px 55px rgba(12,5,62,.25),
+        inset 0 1px 1px rgba(255,255,255,.2);
+}
+
+.hero-background-glow {
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    right: 12%;
+    top: -150px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(106,119,255,.45),
+        rgba(163,77,255,.12) 45%,
+        transparent 70%
+    );
+
+    filter: blur(12px);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+    width: 47%;
+    padding: 36px 0 32px 42px;
+}
+
+.hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+
+    padding: 8px 15px;
+    border-radius: 30px;
+
+    color: #f1eaff;
+    background: rgba(255,255,255,.10);
+    border: 1px solid rgba(255,255,255,.20);
+
+    backdrop-filter: blur(12px);
+}
+
+.eyebrow-star {
+    color: #80eaff;
+    font-size: 15px;
+}
+
+.hero-title {
+    margin-top: 22px;
+    color: white;
+    font-size: clamp(25px,3vw,39px);
+    line-height: 1.12;
+    font-weight: 500;
+    letter-spacing: .5px;
+}
+
+.gradient-title {
+    margin-top: 2px;
+    font-size: clamp(36px,4.5vw,59px);
+    font-weight: 900;
+    line-height: .99;
+    letter-spacing: -1.8px;
+
+    background: linear-gradient(
+        100deg,
+        #d88bff,
+        #9d9cff 45%,
+        #6ce5ff
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter: drop-shadow(0 5px 15px rgba(141,107,255,.25));
+}
+
+.hero-description {
+    max-width: 420px;
+    margin-top: 13px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #eee8ff;
+}
+
+/* HERO BUTTON */
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-top: 15px;
+    padding: 11px 19px;
+
+    border-radius: 30px;
+
+    background: linear-gradient(110deg,#dc79ff,#5b91ff);
+    border: 1px solid rgba(255,255,255,.5);
+
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .5px;
+
+    box-shadow:
+        0 5px 20px rgba(138,82,255,.5),
+        inset 0 1px 2px rgba(255,255,255,.4);
+}
+
+.hero-button span {
+    font-size: 17px;
+}
+
+/* HERO FEATURE LABELS */
+
+.hero-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.hero-feature {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 9px;
+
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 20px;
+
+    background: rgba(255,255,255,.09);
+    color: #eeeaff;
+
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.hero-feature:nth-child(1)::after {
+    content: "Revenue Intelligence";
+}
+
+.hero-feature:nth-child(2)::after {
+    content: "Customer Analytics";
+}
+
+.hero-feature:nth-child(3)::after {
+    content: "Product Performance";
+}
+
+.hero-feature:nth-child(4)::after {
+    content: "Discount Analysis";
+}
+
+.hero-feature span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #79e5ff;
+    box-shadow: 0 0 8px #79e5ff;
+}
+
+.hero-caption {
+    margin-top: 15px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    color: #dcd3ff;
+}
+
+.hero-caption span {
+    padding: 0 7px;
+    color: #76eaff;
+}
+
+.hero-bottom-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #c18aff,
+        #72e5ff,
+        transparent
+    );
+}
+
+/* =====================================================
+   GLOBAL MAP VISUAL
+===================================================== */
+
+.world-map-area {
+    position: absolute;
+    z-index: 2;
+    width: 55%;
+    height: 100%;
+    right: 0;
+    top: 0;
+    overflow: hidden;
+}
+
+.world-map {
+    position: absolute;
+    width: 100%;
+    height: 75%;
+    top: 5%;
+    right: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            rgba(92,198,255,.25),
+            transparent 60%
+        ),
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 39px,
+            rgba(150,180,255,.07) 40px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 39px,
+            rgba(150,180,255,.07) 40px
+        );
+}
+
+.map-grid {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(
+            circle,
+            rgba(147,222,255,.85) 1px,
+            transparent 2px
+        );
+    background-size: 12px 12px;
+    opacity: .28;
+}
+
+.map-glow {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            rgba(113,161,255,.45),
+            transparent 60%
+        );
+}
+
+.map-node {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 0 10px #fff, 0 0 22px #70caff;
+}
+
+.node-one { left: 20%; top: 40%; }
+.node-two { left: 43%; top: 28%; }
+.node-three { left: 57%; top: 48%; }
+.node-four { left: 75%; top: 30%; }
+.node-five { left: 84%; top: 60%; }
+
+.map-route {
+    position: absolute;
+    height: 90px;
+    border-top: 2px solid rgba(158,205,255,.8);
+    border-radius: 50%;
+    transform: rotate(-15deg);
+}
+
+.route-one { width: 36%; left: 18%; top: 39%; }
+.route-two { width: 42%; left: 40%; top: 37%; transform: rotate(18deg); }
+.route-three { width: 29%; left: 56%; top: 44%; transform: rotate(-25deg); }
+
+.map-label {
+    position: absolute;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,.7);
+}
+
+.label-one { left: 43%; top: 17%; }
+.label-two { right: 10%; top: 40%; }
+.label-three { left: 13%; top: 53%; }
+
+/* =====================================================
+   LOGISTICS PORT ILLUSTRATION
+===================================================== */
+
+.logistics-scene {
+    position: absolute;
+    width: 100%;
+    height: 34%;
+    bottom: 0;
+    left: 0;
+
+    background: linear-gradient(
+        0deg,
+        rgba(22,37,115,.75),
+        rgba(57,111,206,.12)
+    );
+
+    border-top: 1px solid rgba(167,218,255,.28);
+}
+
+.port-crane {
+    position: absolute;
+    bottom: 20px;
+    width: 5px;
+    height: 100px;
+    background: linear-gradient(#a9bfff,#5d78da);
+    box-shadow: 0 0 10px rgba(112,170,255,.7);
+}
+
+.port-crane::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -35px;
+    width: 75px;
+    height: 4px;
+    background: #9db9ff;
+}
+
+.port-crane::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 31px;
+    width: 2px;
+    height: 52px;
+    background: #a9c9ff;
+}
+
+.crane-one { right: 13%; }
+.crane-two { right: 4%; height: 125px; }
+
+.container-stack {
+    position: absolute;
+    bottom: 21px;
+    right: 21%;
+    display: grid;
+    grid-template-columns: repeat(3,31px);
+    gap: 2px;
+}
+
+.container-stack span {
+    height: 16px;
+    border: 1px solid rgba(255,255,255,.4);
+    background: linear-gradient(135deg,#c16aff,#465fdb);
+    box-shadow: inset 0 1px 4px rgba(255,255,255,.3);
+}
+
+.cargo-ship {
+    position: absolute;
+    bottom: 12px;
+    left: 17%;
+    width: 220px;
+    height: 65px;
+}
+
+.ship-containers {
+    position: absolute;
+    left: 48px;
+    top: 0;
+    width: 115px;
+    height: 35px;
+
+    background: repeating-linear-gradient(
+        90deg,
+        #a45bff 0 28px,
+        #397fe8 28px 56px
+    );
+
+    border: 1px solid rgba(255,255,255,.4);
+}
+
+.ship-body {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 220px;
+    height: 27px;
+
+    background: linear-gradient(100deg,#c8d8ff,#4b75dd);
+    clip-path: polygon(0 0,100% 0,88% 100%,13% 100%);
+    filter: drop-shadow(0 0 10px #75aaff);
+}
+
+.water-reflection {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #72caff,
+        #b889ff,
+        transparent
+    );
+    filter: blur(5px);
+}
+
+/* =====================================================
+   DASHBOARD GRID
+===================================================== */
+
+.dashboard-grid {
+    width: 98%;
+    margin: 15px auto 12px;
+
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 13px;
+}
+
+/* Applies to both div cards and clickable anchor cards */
+
+.dashboard-card,
+a.dashboard-card {
+    position: relative;
+    min-width: 0;
+    min-height: 155px;
+    padding: 19px 16px;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,.42);
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,.18),
+        rgba(255,255,255,.07)
+    );
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 8px 30px rgba(13,5,68,.22),
+        inset 0 1px 1px rgba(255,255,255,.22);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+a.dashboard-card {
+    text-decoration: none !important;
+    color: inherit !important;
+    cursor: pointer;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255,255,255,.75);
+
+    box-shadow:
+        0 12px 32px rgba(13,5,68,.35),
+        0 0 20px rgba(172,118,255,.22),
+        inset 0 1px 1px rgba(255,255,255,.35);
+}
+
+.card-purple {
+    border-top: 2px solid #d18aff;
+}
+
+.card-blue {
+    border-top: 2px solid #70c8ff;
+}
+
+.card-violet {
+    border-top: 2px solid #b995ff;
+}
+
+.card-cyan {
+    border-top: 2px solid #66edff;
+}
+
+/* =====================================================
+   DASHBOARD ICONS
+===================================================== */
+
+.dashboard-icon {
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    border-radius: 50%;
+
+    background: linear-gradient(
+        140deg,
+        rgba(178,116,255,.65),
+        rgba(67,139,255,.35)
+    );
+
+    border: 1px solid rgba(255,255,255,.45);
+
+    box-shadow:
+        0 0 18px rgba(163,118,255,.45),
+        inset 0 1px 3px rgba(255,255,255,.4);
+}
+
+.dashboard-icon svg {
+    width: 29px;
+    height: 29px;
+}
+
+.percent-icon {
+    font-size: 31px;
+    font-weight: 800;
+}
+
+/* =====================================================
+   DASHBOARD CARD TEXT
+===================================================== */
+
+.card-main {
+    position: relative;
+    z-index: 2;
+    min-width: 0;
+    padding-top: 3px;
+}
+
+.card-main h3 {
+    margin: 0 0 8px;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.35;
+    color: white;
+}
+
+.card-main p {
+    max-width: 180px;
+    margin: 0;
+    font-size: 9px;
+    line-height: 1.55;
+    color: #e5ddff;
+}
+
+.explore-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 10px;
+    padding: 5px 12px;
+
+    border: 1px solid rgba(255,255,255,.5);
+    border-radius: 25px;
+
+    background: linear-gradient(
+        100deg,
+        rgba(178,100,255,.8),
+        rgba(69,129,255,.8)
+    );
+
+    font-size: 9px;
+    font-weight: 800;
+    color: white;
+
+    box-shadow: 0 0 12px rgba(145,102,255,.3);
+}
+
+.explore-label span {
+    font-size: 13px;
+}
+
+/* =====================================================
+   MINI BAR CHARTS
+===================================================== */
+
+.mini-chart {
+    position: absolute;
+    right: 14px;
+    bottom: 15px;
+
+    height: 70px;
+    width: 112px;
+
+    display: flex;
+    align-items: flex-end;
+    gap: 5px;
+
+    opacity: .92;
+}
+
+.mini-chart span {
+    flex: 1;
+    border-radius: 3px 3px 0 0;
+
+    background: linear-gradient(
+        0deg,
+        #7d5bff,
+        #d28cff,
+        #8be8ff
+    );
+
+    box-shadow: 0 0 10px rgba(160,124,255,.35);
+}
+
+.product-chart {
+    width: 98px;
+}
+
+/* =====================================================
+   DONUT CHART
+===================================================== */
+
+.donut-chart {
+    position: absolute;
+    right: 18px;
+    bottom: 24px;
+
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+
+    background: conic-gradient(
+        #d98aff 0 26%,
+        #4da8ff 26% 62%,
+        #6c65ff 62% 82%,
+        #70e7ff 82% 100%
+    );
+
+    box-shadow: 0 0 17px rgba(108,151,255,.35);
+}
+
+.donut-inner {
+    position: absolute;
+    inset: 17px;
+    border-radius: 50%;
+    background: #30227e;
+    border: 1px solid rgba(255,255,255,.25);
+}
+
+/* =====================================================
+   LINE CHART
+===================================================== */
+
+.line-chart {
+    position: absolute;
+    right: 10px;
+    bottom: 15px;
+    width: 110px;
+    height: 65px;
+}
+
+.line-chart svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 1100px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .hero-content {
+        width: 55%;
+    }
+
+    .world-map-area {
+        width: 50%;
+    }
+}
+
+@media (max-width: 700px) {
+    .top-nav {
+        height: auto;
+        min-height: 65px;
+        padding: 12px 16px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .portal-status {
+        font-size: 8px;
+    }
+
+    .hero-section {
+        min-height: 420px;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding: 28px 22px;
+    }
+
+    .world-map-area {
+        width: 100%;
+        height: 45%;
+        top: auto;
+        bottom: 0;
+        opacity: .45;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-card,
+    a.dashboard-card {
+    min-height: 145px;
+    }
+}
+
+section[data-testid="stSidebar"],
+div[data-testid="stSidebar"],
+[data-testid="collapsedControl"] {
+    display: none !important;
+}
